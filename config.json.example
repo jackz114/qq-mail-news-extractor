@@ -1,0 +1,20 @@
+{
+  "email": {
+    "user": "your-qq-number@qq.com",
+    "password": "your-imap-auth-code",
+    "host": "imap.qq.com",
+    "port": 993,
+    "tls": true
+  },
+  "filter": {
+    "senders": [
+      "dan@tldrnewsletter.com",
+      "bensbites@substack.com",
+      "importai@substack.com",
+      "events@deeplearning.ai"
+    ],
+    "days": 7,
+    "folder": "INBOX"
+  },
+  "outputFormat": "text"
+}
